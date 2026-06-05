@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #111424; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: relative; 
+}
+
+
+.botaoCasa, .botaoArvore, .botaoJanela, .botaoCozinha, .botaoPresente, .botaoNoel {
+  position: absolute;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+  transition: all 0.2s ease-in-out;
+  text-transform: uppercase; 
+  letter-spacing: 0.5px;
+}
+
+.botaoCasa:active, .botaoArvore:active, .botaoJanela:active, 
+.botaoCozinha:active, .botaoPresente:active, .botaoNoel:active {
+  transform: scale(0.94);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.botaoCasa {
+  background-color: #9c2826; 
+  color: #ffffff;
+  left: 205px; 
+  top: 280px;
+  padding: 5px 12px;
+  font-size: 11px;
+}
+
+.botaoCasa:hover {
+  background-color: #bd3331;
+  transform: scale(1.05);
+}
+
+.botaoArvore {
+  background-color: #2e7d32; 
+  color: #ffffff;
+  left: 405px; 
+  top: 210px;
+  padding: 6px 14px;
+  font-size: 11px;
+}
+
+.botaoArvore:hover {
+  background-color: #388e3c;
+  transform: scale(1.05);
+}
+
+
+.botaoJanela {
+  background-color: #7e471a; 
+  color: #ffffff;
+  left: 240px; 
+  top: 235px;
+  padding: 6px 14px;
+  font-size: 12px;
+}
+
+.botaoJanela:hover {
+  background-color: #2b1c0b;
+  transform: scale(1.05);
+}
+
+
+.botaoCozinha {
+  background-color: #6d4c41; 
+  color: #ffffff;
+  left: 450px; 
+  top: 245px;
+  padding: 8px 14px;
+  font-size: 11px;
+}
+
+.botaoCozinha:hover {
+  background-color: #8d6e63;
+  transform: scale(1.05);
+}
+
+
+.botaoPresente {
+  background-color: #d32f2f; 
+  color: #ffffff;
+  left: 75px; 
+  top: 425px;
+  padding: 6px 12px;
+  font-size: 11px;
+}
+
+.botaoPresente:hover {
+  background-color: #f44336;
+  transform: scale(1.05);
+}
+
+
+.botaoNoel {
+  background-color: #ffb300; 
+  color: #0d1b2a;
+  left: 240px; 
+  top: 140px;
+  padding: 6px 12px;
+  font-size: 10px;
+}
+
+.botaoNoel:hover {
+  background-color: #ffe082;
+  transform: scale(1.05);
+}
